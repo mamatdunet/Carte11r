@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1900" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <radialGradient id="ciel" cx="50%" cy="50%" r="80%">
+      <stop offset="0%" stop-color="#e8dfce" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#bfb9a6" stop-opacity="1"/>
+    </radialGradient>
+    <pattern id="granit" x="0" y="0" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#7c7468"/>
+      <circle cx="3" cy="4" r="0.9" fill="#3a3530"/>
+      <circle cx="9" cy="2" r="0.6" fill="#a89e8a"/>
+      <circle cx="11" cy="9" r="0.8" fill="#3a3530"/>
+      <circle cx="2" cy="11" r="0.7" fill="#a89e8a"/>
+      <circle cx="6" cy="8" r="0.5" fill="#5a5248"/>
+      <circle cx="13" cy="13" r="0.4" fill="#3a3530"/>
+    </pattern>
+    <pattern id="granitClair" x="0" y="0" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#9c9388"/>
+      <circle cx="2" cy="3" r="0.5" fill="#5a5248"/>
+      <circle cx="7" cy="6" r="0.4" fill="#bcb3a4"/>
+      <circle cx="4" cy="8" r="0.4" fill="#5a5248"/>
+    </pattern>
+  </defs>
+
+  <rect width="1400" height="1900" fill="url(#ciel)"/>
+
+  <g id="cadre">
+    <rect x="50" y="50" width="1300" height="1800" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+    <rect x="62" y="62" width="1276" height="1776" fill="none" stroke="#1a1a1a" stroke-width="0.4"/>
+  </g>
+
+  <g id="titre">
+    <text x="90" y="120" font-size="34" letter-spacing="2" fill="#1a1a1a">DU POINT DE VUE D'UN PAVÉ</text>
+    <text x="90" y="156" font-size="15" font-style="italic" fill="#3a3a3a">Carte subjective décentrée — rue du Château · Nantes · depuis 1684</text>
+    <line x1="90" y1="172" x2="660" y2="172" stroke="#8b3a1e" stroke-width="0.8"/>
+    <text x="90" y="194" font-size="11" fill="#5a5a5a">d'après Terra Forma &amp; Gaïagraphie — B42 · planche IV · ici, l'observateur est en granit</text>
+  </g>
+
+  <!-- Pavage au premier plan : vue zénithale extrême, comme si on était couché dessus.
+       Le pavé-héros est au centre-bas (700, 1700), entouré de ses voisins. -->
+  <g id="pavage-premier-plan">
+    <!-- Pavés voisins en arrière-plan (perspective : plus petits en haut) -->
+    <g opacity="0.85">
+      <!-- rangée éloignée -->
+      <rect x="380" y="1480" width="60" height="36" rx="3" fill="url(#granitClair)" stroke="#2a2622" stroke-width="0.6"/>
+      <rect x="450" y="1480" width="60" height="36" rx="3" fill="url(#granitClair)" stroke="#2a2622" stroke-width="0.6"/>
+      <rect x="520" y="1480" width="60" height="36" rx="3" fill="url(#granitClair)" stroke="#2a2622" stroke-width="0.6"/>
+      <rect x="590" y="1480" width="60" height="36" rx="3" fill="url(#granitClair)" stroke="#2a2622" stroke-width="0.6"/>
+      <rect x="660" y="1480" width="60" height="36" rx="3" fill="url(#granitClair)" stroke="#2a2622" stroke-width="0.6"/>
+      <rect x="730" y="1480" width="60" height="36" rx="3" fill="url(#granitClair)" stroke="#2a2622" stroke-width="0.6"/>
+      <rect x="800" y="1480" width="60" height="36" rx="3" fill="url(#granitClair)" stroke="#2a2622" stroke-width="0.6"/>
+      <rect x="870" y="1480" width="60" height="36" rx="3" fill="url(#granitClair)" stroke="#2a2622" stroke-width="0.6"/>
+      <rect x="940" y="1480" width="60" height="36" rx="3" fill="url(#granitClair)" stroke="#2a2622" stroke-width="0.6"/>
+      <rect x="1010" y="1480" width="60" height="36" rx="3" fill="url(#granitClair)" stroke="#2a2622" stroke-width="0.6"/>
+    </g>
+
+    <!-- Rangée moyenne -->
+    <g>
+      <rect x="320" y="1530" width="76" height="48" rx="4" fill="url(#granit)" stroke="#1a1a1a" stroke-width="0.7"/>
+      <rect x="406" y="1530" width="76" height="48" rx="4" fill="url(#granit)" stroke="#1a1a1a" stroke-width="0.7"/>
+      <rect x="492" y="1530" width="76" height="48" rx="4" fill="url(#granit)" stroke="#1a1a1a" stroke-width="0.7"/>
+      <rect x="578" y="1530" width="76" height="48" rx="4" fill="url(#granit)" stroke="#1a1a1a" stroke-width="0.7"/>
+      <rect x="664" y="1530" width="76" height="48" rx="4" fill="url(#granit)" stroke="#1a1a1a" stroke-width="0.7"/>
+      <rect x="750" y="1530" width="76" height="48" rx="4" fill="url(#granit)" stroke="#1a1a1a" stroke-width="0.7"/>
+      <rect x="836" y="1530" width="76" height="48" rx="4" fill="url(#granit)" stroke="#1a1a1a" stroke-width="0.7"/>
+      <rect x="922" y="1530" width="76" height="48" rx="4" fill="url(#granit)" stroke="#1a1a1a" stroke-width="0.7"/>
+      <rect x="1008" y="1530" width="76" height="48" rx="4" fill="url(#granit)" stroke="#1a1a1a" stroke-width="0.7"/>
+    </g>
+
+    <!-- Rangée proche -->
+    <g>
+      <rect x="240" y="1592" width="100" height="64" rx="5" fill="url(#granit)" stroke="#1a1a1a" stroke-width="0.9"/>
+      <rect x="350" y="1592" width="100" height="64" rx="5" fill="url(#granit)" stroke="#1a1a1a" stroke-width="0.9"/>
+      <rect x="460" y="1592" width="100" height="64" rx="5" fill="url(#granit)" stroke="#1a1a1a" stroke-width="0.9"/>
+      <rect x="840" y="1592" width="100" height="64" rx="5" fill="url(#granit)" stroke="#1a1a1a" stroke-width="0.9"/>
+      <rect x="950" y="1592" width="100" height="64" rx="5" fill="url(#granit)" stroke="#1a1a1a" stroke-width="0.9"/>
+      <rect x="1060" y="1592" width="100" height="64" rx="5" fill="url(#granit)" stroke="#1a1a1a" stroke-width="0.9"/>
+    </g>
+
+    <!-- Joints sombres / mousse entre les pavés -->
+    <g fill="#1a1a1a" opacity="0.4">
+      <circle cx="790" cy="1665" r="2"/>
+      <circle cx="455" cy="1672" r="1.5"/>
+      <circle cx="1010" cy="1670" r="2"/>
+    </g>
+
+    <!-- LE PAVÉ-HÉROS : énorme, au centre, posé en 1684 -->
+    <g id="pave-heros">
+      <!-- Ombre portée -->
+      <ellipse cx="700" cy="1815" rx="240" ry="20" fill="#1a1a1a" opacity="0.18"/>
+
+      <!-- Le pavé lui-même -->
+      <path d="M 470 1672 L 930 1672 L 950 1810 L 450 1810 Z"
+            fill="url(#granit)" stroke="#1a1a1a" stroke-width="1.5"/>
+
+      <!-- Texture interne supplémentaire : marbrures, micas -->
+      <g opacity="0.6">
+        <circle cx="540" cy="1720" r="4" fill="#3a3530"/>
+        <circle cx="620" cy="1745" r="6" fill="#a89e8a"/>
+        <circle cx="720" cy="1700" r="3" fill="#3a3530"/>
+        <circle cx="780" cy="1760" r="5" fill="#3a3530"/>
+        <circle cx="850" cy="1720" r="4" fill="#a89e8a"/>
+        <circle cx="680" cy="1780" r="4" fill="#5a5248"/>
+        <path d="M 500 1740 Q 600 1735 700 1745" stroke="#3a3530" stroke-width="0.5" fill="none"/>
+        <path d="M 600 1770 Q 720 1775 850 1770" stroke="#3a3530" stroke-width="0.5" fill="none"/>
+      </g>
+
+      <!-- Cicatrice : usure des pas répétés au centre -->
+      <ellipse cx="700" cy="1740" rx="80" ry="14" fill="#5a5248" opacity="0.3"/>
+
+      <!-- Date gravée (clin d'œil) -->
+      <text x="700" y="1745" font-size="14" text-anchor="middle" font-style="italic" fill="#1a1a1a" opacity="0.55">posé en 1684</text>
+    </g>
+
+    <!-- Sol au-delà du pavé : dégradé vers profondeur -->
+    <rect x="62" y="1810" width="1276" height="28" fill="#2a2622" opacity="0.6"/>
+  </g>
+
+  <!-- Façades en contre-plongée extrême : trapèzes qui s'évasent vers le bas (vue depuis le pavé) -->
+  <g id="facades-grenouille">
+    <!-- Façade gauche (côté nord) -->
+    <path d="M 62 250 L 480 250 L 240 1672 L 62 1672 Z"
+          fill="#d4c4a4" stroke="#1a1a1a" stroke-width="0.8" opacity="0.92"/>
+
+    <!-- Lignes d'horizon des étages, qui convergent en perspective -->
+    <path d="M 62 480 L 422 480" stroke="#1a1a1a" stroke-width="0.5" opacity="0.6"/>
+    <path d="M 62 760 L 380 760" stroke="#1a1a1a" stroke-width="0.5" opacity="0.6"/>
+    <path d="M 62 1080 L 330 1080" stroke="#1a1a1a" stroke-width="0.5" opacity="0.6"/>
+    <path d="M 62 1400 L 280 1400" stroke="#1a1a1a" stroke-width="0.5" opacity="0.6"/>
+
+    <!-- Quelques fenêtres déformées par la perspective -->
+    <g fill="#2a2622">
+      <path d="M 90 540 L 230 540 L 226 600 L 88 600 Z"/>
+      <path d="M 260 540 L 400 540 L 388 600 L 252 600 Z"/>
+      <path d="M 90 820 L 215 820 L 210 880 L 88 880 Z"/>
+      <path d="M 240 820 L 365 820 L 350 880 L 232 880 Z"/>
+      <path d="M 90 1140 L 200 1140 L 192 1200 L 86 1200 Z"/>
+      <path d="M 220 1140 L 330 1140 L 318 1200 L 212 1200 Z"/>
+      <path d="M 90 1460 L 188 1460 L 178 1520 L 84 1520 Z"/>
+    </g>
+
+    <!-- Lucarne tout en haut (échappée) -->
+    <path d="M 240 250 L 320 250 L 310 320 L 250 320 Z" fill="#9a8a6a" stroke="#1a1a1a" stroke-width="0.5"/>
+
+    <!-- Façade droite (côté sud) -->
+    <path d="M 1338 250 L 920 250 L 1160 1672 L 1338 1672 Z"
+          fill="#d4c4a4" stroke="#1a1a1a" stroke-width="0.8" opacity="0.92"/>
+
+    <path d="M 1338 480 L 978 480" stroke="#1a1a1a" stroke-width="0.5" opacity="0.6"/>
+    <path d="M 1338 760 L 1020 760" stroke="#1a1a1a" stroke-width="0.5" opacity="0.6"/>
+    <path d="M 1338 1080 L 1070 1080" stroke="#1a1a1a" stroke-width="0.5" opacity="0.6"/>
+    <path d="M 1338 1400 L 1120 1400" stroke="#1a1a1a" stroke-width="0.5" opacity="0.6"/>
+
+    <g fill="#2a2622">
+      <path d="M 1310 540 L 1170 540 L 1174 600 L 1312 600 Z"/>
+      <path d="M 1140 540 L 1000 540 L 1012 600 L 1148 600 Z"/>
+      <path d="M 1310 820 L 1185 820 L 1190 880 L 1312 880 Z"/>
+      <path d="M 1160 820 L 1035 820 L 1050 880 L 1168 880 Z"/>
+      <path d="M 1310 1140 L 1200 1140 L 1208 1200 L 1314 1200 Z"/>
+      <path d="M 1180 1140 L 1070 1140 L 1082 1200 L 1188 1200 Z"/>
+      <path d="M 1310 1460 L 1212 1460 L 1222 1520 L 1316 1520 Z"/>
+    </g>
+
+    <!-- Lucarne datée 1684 sur la façade droite (référence Hôtel Goulaine de Harrouys) -->
+    <path d="M 1080 230 L 1160 230 L 1170 310 L 1090 310 Z" fill="#9a8a6a" stroke="#1a1a1a" stroke-width="0.7"/>
+    <text x="1125" y="278" font-size="9" text-anchor="middle" fill="#8b3a1e" font-style="italic">1684</text>
+    <line x1="1125" y1="220" x2="1125" y2="180" stroke="#8b3a1e" stroke-width="0.4"/>
+    <text x="1125" y="170" font-size="9" text-anchor="middle" fill="#8b3a1e" font-style="italic">la lucarne du n°14 :</text>
+    <text x="1125" y="158" font-size="9" text-anchor="middle" fill="#8b3a1e" font-style="italic">son aînée d'un mois</text>
+  </g>
+
+  <!-- Tranche de ciel visible entre les façades : c'est ce que VOIT le pavé -->
+  <g id="tranche-ciel">
+    <path d="M 480 250 L 920 250 L 1160 1672 L 240 1672 Z" fill="url(#ciel)"/>
+    <!-- Petites étoiles : 340 années accumulées -->
+    <g fill="#3a3530" opacity="0.45">
+      <circle cx="560" cy="320" r="1"/>
+      <circle cx="640" cy="380" r="0.8"/>
+      <circle cx="720" cy="290" r="1.2"/>
+      <circle cx="820" cy="350" r="1"/>
+      <circle cx="540" cy="450" r="0.8"/>
+      <circle cx="700" cy="520" r="1"/>
+      <circle cx="860" cy="490" r="0.7"/>
+      <circle cx="610" cy="610" r="1.1"/>
+      <circle cx="780" cy="680" r="0.9"/>
+      <circle cx="500" cy="780" r="0.8"/>
+      <circle cx="900" cy="820" r="1"/>
+      <circle cx="650" cy="900" r="0.9"/>
+    </g>
+    <!-- Au plus haut : quelques nuages stylisés -->
+    <ellipse cx="700" cy="280" rx="80" ry="10" fill="#9a8a6a" opacity="0.25"/>
+    <ellipse cx="640" cy="310" rx="55" ry="7" fill="#9a8a6a" opacity="0.18"/>
+  </g>
+  <g id="timeline-pave" font-family="Georgia, serif">
+    <line x1="700" y1="270" x2="700" y2="1660" stroke="#1a1a1a" stroke-width="0.4" stroke-dasharray="2 4" opacity="0.5"/>
+    <line x1="695" y1="335.0" x2="705" y2="335.0" stroke="#1a1a1a" stroke-width="0.4" opacity="0.4"/>
+    <text x="708" y="338.0" font-size="8" fill="#5a5a5a" opacity="0.7">1700</text>
+    <line x1="695" y1="436.6" x2="705" y2="436.6" stroke="#1a1a1a" stroke-width="0.4" opacity="0.4"/>
+    <text x="708" y="439.6" font-size="8" fill="#5a5a5a" opacity="0.7">1725</text>
+    <line x1="695" y1="538.2" x2="705" y2="538.2" stroke="#1a1a1a" stroke-width="0.4" opacity="0.4"/>
+    <text x="708" y="541.2" font-size="8" fill="#5a5a5a" opacity="0.7">1750</text>
+    <line x1="695" y1="639.9" x2="705" y2="639.9" stroke="#1a1a1a" stroke-width="0.4" opacity="0.4"/>
+    <text x="708" y="642.9" font-size="8" fill="#5a5a5a" opacity="0.7">1775</text>
+    <line x1="695" y1="741.5" x2="705" y2="741.5" stroke="#1a1a1a" stroke-width="0.4" opacity="0.4"/>
+    <text x="708" y="744.5" font-size="8" fill="#5a5a5a" opacity="0.7">1800</text>
+    <line x1="695" y1="843.1" x2="705" y2="843.1" stroke="#1a1a1a" stroke-width="0.4" opacity="0.4"/>
+    <text x="708" y="846.1" font-size="8" fill="#5a5a5a" opacity="0.7">1825</text>
+    <line x1="695" y1="944.7" x2="705" y2="944.7" stroke="#1a1a1a" stroke-width="0.4" opacity="0.4"/>
+    <text x="708" y="947.7" font-size="8" fill="#5a5a5a" opacity="0.7">1850</text>
+    <line x1="695" y1="1046.3" x2="705" y2="1046.3" stroke="#1a1a1a" stroke-width="0.4" opacity="0.4"/>
+    <text x="708" y="1049.3" font-size="8" fill="#5a5a5a" opacity="0.7">1875</text>
+    <line x1="695" y1="1147.9" x2="705" y2="1147.9" stroke="#1a1a1a" stroke-width="0.4" opacity="0.4"/>
+    <text x="708" y="1150.9" font-size="8" fill="#5a5a5a" opacity="0.7">1900</text>
+    <line x1="695" y1="1249.5" x2="705" y2="1249.5" stroke="#1a1a1a" stroke-width="0.4" opacity="0.4"/>
+    <text x="708" y="1252.5" font-size="8" fill="#5a5a5a" opacity="0.7">1925</text>
+    <line x1="695" y1="1351.1" x2="705" y2="1351.1" stroke="#1a1a1a" stroke-width="0.4" opacity="0.4"/>
+    <text x="708" y="1354.1" font-size="8" fill="#5a5a5a" opacity="0.7">1950</text>
+    <line x1="695" y1="1452.7" x2="705" y2="1452.7" stroke="#1a1a1a" stroke-width="0.4" opacity="0.4"/>
+    <text x="708" y="1455.7" font-size="8" fill="#5a5a5a" opacity="0.7">1975</text>
+    <line x1="695" y1="1554.3" x2="705" y2="1554.3" stroke="#1a1a1a" stroke-width="0.4" opacity="0.4"/>
+    <text x="708" y="1557.3" font-size="8" fill="#5a5a5a" opacity="0.7">2000</text>
+    <line x1="695" y1="1655.9" x2="705" y2="1655.9" stroke="#1a1a1a" stroke-width="0.4" opacity="0.4"/>
+    <text x="708" y="1658.9" font-size="8" fill="#5a5a5a" opacity="0.7">2025</text>
+    <circle cx="700" cy="270.0" r="3.5" fill="#8b3a1e" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="270.0" x2="502.0" y2="270.0" stroke="#8b3a1e" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="496.0" y="267.0" font-size="11" fill="#8b3a1e" text-anchor="end" font-weight="600">1684 · POSE</text>
+    <text x="496.0" y="281.0" font-size="9" fill="#3a3a3a" text-anchor="end" font-style="italic">« le paveur me cale entre mes voisins »</text>
+    <circle cx="700" cy="274.1" r="3.5" fill="#a83a4a" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="274.1" x2="898.6" y2="274.1" stroke="#a83a4a" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="904.6" y="271.1" font-size="11" fill="#a83a4a" text-anchor="start" font-weight="600">1685 · Édit de Fontainebleau</text>
+    <text x="904.6" y="285.1" font-size="9" fill="#3a3a3a" text-anchor="start" font-style="italic">« les huguenots fuient — sandales rapides »</text>
+    <circle cx="700" cy="416.3" r="3.5" fill="#c79960" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="416.3" x2="479.3" y2="416.3" stroke="#c79960" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="473.3" y="413.3" font-size="11" fill="#c79960" text-anchor="end" font-weight="600">1720 · magistrats</text>
+    <text x="473.3" y="427.3" font-size="9" fill="#3a3a3a" text-anchor="end" font-style="italic">« les sabots des robins de la Chambre »</text>
+    <circle cx="700" cy="583.0" r="3.5" fill="#3a6e7a" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="583.0" x2="946.6" y2="583.0" stroke="#3a6e7a" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="952.6" y="580.0" font-size="11" fill="#3a6e7a" text-anchor="start" font-weight="600">1761 · averse</text>
+    <text x="952.6" y="594.0" font-size="9" fill="#3a3a3a" text-anchor="start" font-style="italic">« première grosse averse mémorisée »</text>
+    <circle cx="700" cy="696.8" r="3.5" fill="#8b3a1e" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="696.8" x2="435.7" y2="696.8" stroke="#8b3a1e" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="429.7" y="693.8" font-size="11" fill="#8b3a1e" text-anchor="end" font-weight="600">1789 · Révolution</text>
+    <text x="429.7" y="707.8" font-size="9" fill="#3a3a3a" text-anchor="end" font-style="italic">« des pieds nus, en grand nombre »</text>
+    <circle cx="700" cy="713.0" r="3.5" fill="#3a6e7a" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="713.0" x2="966.8" y2="713.0" stroke="#3a6e7a" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="972.8" y="710.0" font-size="11" fill="#3a6e7a" text-anchor="start" font-weight="600">1793 · Vendée</text>
+    <text x="972.8" y="724.0" font-size="9" fill="#3a3a3a" text-anchor="start" font-style="italic">« du sang chaud, pas de la pluie »</text>
+    <circle cx="700" cy="717.1" r="3.5" fill="#8b3a1e" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="717.1" x2="432.5" y2="717.1" stroke="#8b3a1e" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="426.5" y="714.1" font-size="11" fill="#8b3a1e" text-anchor="end" font-weight="600">1794 · généraux au n°3</text>
+    <text x="426.5" y="728.1" font-size="9" fill="#3a3a3a" text-anchor="end" font-style="italic">« Vimeux, Canclaux, Dufresse — bottes lourdes »</text>
+    <circle cx="700" cy="802.4" r="3.5" fill="#a83a4a" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="802.4" x2="980.7" y2="802.4" stroke="#a83a4a" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="986.7" y="799.4" font-size="11" fill="#a83a4a" text-anchor="start" font-weight="600">1815 · Empire qui tombe</text>
+    <text x="986.7" y="813.4" font-size="9" fill="#3a3a3a" text-anchor="start" font-style="italic">« les uniformes changent, les pas restent »</text>
+    <circle cx="700" cy="863.4" r="3.5" fill="#c79960" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="863.4" x2="409.8" y2="863.4" stroke="#c79960" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="403.8" y="860.4" font-size="11" fill="#c79960" text-anchor="end" font-weight="600">1830 · lampes à huile</text>
+    <text x="403.8" y="874.4" font-size="9" fill="#3a3a3a" text-anchor="end" font-style="italic">« fuites grasses, premières taches noires »</text>
+    <circle cx="700" cy="1013.8" r="3.5" fill="#a83a4a" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="1013.8" x2="1013.6" y2="1013.8" stroke="#a83a4a" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="1019.6" y="1010.8" font-size="11" fill="#a83a4a" text-anchor="start" font-weight="600">1867 · 1867 — séisme</text>
+    <text x="1019.6" y="1024.8" font-size="9" fill="#3a3a3a" text-anchor="start" font-style="italic">« à 30 m vers l'ouest, des pavés disparaissent »</text>
+    <circle cx="700" cy="1026.0" r="3.5" fill="#8b3a1e" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="1026.0" x2="384.5" y2="1026.0" stroke="#8b3a1e" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="378.5" y="1023.0" font-size="11" fill="#8b3a1e" text-anchor="end" font-weight="600">1870 · guerre franco-pruss.</text>
+    <text x="378.5" y="1037.0" font-size="9" fill="#3a3a3a" text-anchor="end" font-style="italic">« régiments qui marchent vers l'est »</text>
+    <circle cx="700" cy="1147.9" r="3.5" fill="#a83a4a" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="1147.9" x2="1034.4" y2="1147.9" stroke="#a83a4a" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="1040.4" y="1144.9" font-size="11" fill="#a83a4a" text-anchor="start" font-weight="600">1900 · tramways</text>
+    <text x="1040.4" y="1158.9" font-size="9" fill="#3a3a3a" text-anchor="start" font-style="italic">« à proximité, un grondement métallique »</text>
+    <circle cx="700" cy="1204.8" r="3.5" fill="#8b3a1e" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="1204.8" x2="356.7" y2="1204.8" stroke="#8b3a1e" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="350.7" y="1201.8" font-size="11" fill="#8b3a1e" text-anchor="end" font-weight="600">1914 · août 14</text>
+    <text x="350.7" y="1215.8" font-size="9" fill="#3a3a3a" text-anchor="end" font-style="italic">« des fils s'en vont — pas de retour »</text>
+    <circle cx="700" cy="1310.5" r="3.5" fill="#8b3a1e" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="1310.5" x2="1059.7" y2="1310.5" stroke="#8b3a1e" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="1065.7" y="1307.5" font-size="11" fill="#8b3a1e" text-anchor="start" font-weight="600">1940 · occupation</text>
+    <text x="1065.7" y="1321.5" font-size="9" fill="#3a3a3a" text-anchor="start" font-style="italic">« des bottes ferrées, étrangères »</text>
+    <circle cx="700" cy="1322.7" r="3.5" fill="#a83a4a" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="1322.7" x2="338.4" y2="1322.7" stroke="#a83a4a" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="332.4" y="1319.7" font-size="11" fill="#a83a4a" text-anchor="end" font-weight="600">1943 · 16 septembre</text>
+    <text x="332.4" y="1333.7" font-size="9" fill="#3a3a3a" text-anchor="end" font-style="italic">« Nantes bombardée — la rue tremble entière »</text>
+    <circle cx="700" cy="1326.7" r="3.5" fill="#3a6e7a" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="1326.7" x2="1062.2" y2="1326.7" stroke="#3a6e7a" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="1068.2" y="1323.7" font-size="11" fill="#3a6e7a" text-anchor="start" font-weight="600">1944 · Libération</text>
+    <text x="1068.2" y="1337.7" font-size="9" fill="#3a3a3a" text-anchor="start" font-style="italic">« vin renversé, larmes, confettis »</text>
+    <circle cx="700" cy="1424.3" r="3.5" fill="#8b3a1e" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="1424.3" x2="322.6" y2="1424.3" stroke="#8b3a1e" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="316.6" y="1421.3" font-size="11" fill="#8b3a1e" text-anchor="end" font-weight="600">1968 · Mai</text>
+    <text x="316.6" y="1435.3" font-size="9" fill="#3a3a3a" text-anchor="end" font-style="italic">« des pavés voisins partent en barricades »</text>
+    <circle cx="700" cy="1493.4" r="3.5" fill="#c79960" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="1493.4" x2="1088.1" y2="1493.4" stroke="#c79960" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="1094.1" y="1490.4" font-size="11" fill="#c79960" text-anchor="start" font-weight="600">1985 · voitures</text>
+    <text x="1094.1" y="1504.4" font-size="9" fill="#3a3a3a" text-anchor="start" font-style="italic">« gasoil, mazout, plomb — j'apprends le pétrole »</text>
+    <circle cx="700" cy="1582.8" r="3.5" fill="#8b3a1e" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="1582.8" x2="298.0" y2="1582.8" stroke="#8b3a1e" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="292.0" y="1579.8" font-size="11" fill="#8b3a1e" text-anchor="end" font-weight="600">2007 · piétonisation</text>
+    <text x="292.0" y="1593.8" font-size="9" fill="#3a3a3a" text-anchor="end" font-style="italic">« les voitures se taisent enfin »</text>
+    <circle cx="700" cy="1603.1" r="3.5" fill="#a83a4a" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="1603.1" x2="1105.2" y2="1603.1" stroke="#a83a4a" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="1111.2" y="1600.1" font-size="11" fill="#a83a4a" text-anchor="start" font-weight="600">2012 · Voyage à Nantes</text>
+    <text x="1111.2" y="1614.1" font-size="9" fill="#3a3a3a" text-anchor="start" font-style="italic">« millions de pas neufs chaque été »</text>
+    <circle cx="700" cy="1623.4" r="3.5" fill="#5a7a3a" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="1623.4" x2="291.7" y2="1623.4" stroke="#5a7a3a" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="285.7" y="1620.4" font-size="11" fill="#5a7a3a" text-anchor="end" font-weight="600">2017 · Straed ar C'hastell</text>
+    <text x="285.7" y="1634.4" font-size="9" fill="#3a3a3a" text-anchor="end" font-style="italic">« on me redonne un nom breton »</text>
+    <circle cx="700" cy="1635.6" r="3.5" fill="#2a3a5a" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="1635.6" x2="1110.2" y2="1635.6" stroke="#2a3a5a" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="1116.2" y="1632.6" font-size="11" fill="#2a3a5a" text-anchor="start" font-weight="600">2020 · covid</text>
+    <text x="1116.2" y="1646.6" font-size="9" fill="#3a3a3a" text-anchor="start" font-style="italic">« rien — pour la première fois en 336 ans »</text>
+    <circle cx="700" cy="1651.9" r="3.5" fill="#8b3a1e" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="1651.9" x2="287.3" y2="1651.9" stroke="#8b3a1e" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="281.3" y="1648.9" font-size="11" fill="#8b3a1e" text-anchor="end" font-weight="600">2024 · JO 2024</text>
+    <text x="281.3" y="1662.9" font-size="9" fill="#3a3a3a" text-anchor="end" font-style="italic">« la flamme passe au loin, mes voisins vibrent »</text>
+    <circle cx="700" cy="1660.0" r="3.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="700" y1="1660.0" x2="1114.0" y2="1660.0" stroke="#1a1a1a" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.7"/>
+    <text x="1120.0" y="1657.0" font-size="11" fill="#1a1a1a" text-anchor="start" font-weight="600">2026 · aujourd'hui</text>
+    <text x="1120.0" y="1671.0" font-size="9" fill="#3a3a3a" text-anchor="start" font-style="italic">« tu lis ceci — tes pas vont s'inscrire »</text>
+  </g>
+
+  <g id="rosace-sens" transform="translate(170 380)">
+    <rect x="-90" y="-30" width="320" height="280" fill="#f2ece0" stroke="#1a1a1a" stroke-width="0.5" opacity="0.95"/>
+    <text x="-78" y="-10" font-size="12" font-weight="600" letter-spacing="1" fill="#1a1a1a">LES SIX SENS DU PAVÉ</text>
+    <line x1="-78" y1="-2" x2="220" y2="-2" stroke="#8b3a1e" stroke-width="0.4"/>
+
+    <g font-size="10" fill="#1a1a1a">
+      <circle cx="-66" cy="22" r="6" fill="#8b3a1e"/>
+      <text x="-50" y="26">pression — pas, sabots, roues</text>
+
+      <circle cx="-66" cy="48" r="6" fill="#a83a4a"/>
+      <text x="-50" y="52">vibration — démolition, métro, tonnerre</text>
+
+      <circle cx="-66" cy="74" r="6" fill="#3a6e7a"/>
+      <text x="-50" y="78">humidité — pluie, sang, vin, urines</text>
+
+      <circle cx="-66" cy="100" r="6" fill="#c79960"/>
+      <text x="-50" y="104">chimie — sel, gasoil, javel, mazout</text>
+
+      <circle cx="-66" cy="126" r="6" fill="#5a7a3a"/>
+      <text x="-50" y="130">son — cloches, cris, langues entendues</text>
+
+      <circle cx="-66" cy="152" r="6" fill="#2a3a5a"/>
+      <text x="-50" y="156">silence — l'absence est aussi un signal</text>
+    </g>
+
+    <text x="-78" y="190" font-size="10" font-style="italic" fill="#3a3a3a">Le pavé n'a pas de vue.</text>
+    <text x="-78" y="206" font-size="10" font-style="italic" fill="#3a3a3a">Sa carte est tactile, chimique,</text>
+    <text x="-78" y="222" font-size="10" font-style="italic" fill="#3a3a3a">vibratoire — jamais visuelle.</text>
+    <text x="-78" y="244" font-size="9" fill="#5a5a5a">(la "vue" sur le ciel est une licence cartographique)</text>
+  </g>
+
+  <g id="cartouche-bas" transform="translate(90 1860)">
+    <text x="0" y="-32" font-size="13" font-style="italic" fill="#1a1a1a">Lecture.</text>
+    <text x="0" y="-12" font-size="11" fill="#2a2622">Le pavé n'a pas de carte ; il a une mémoire compressée. Cette planche tente de la</text>
+    <text x="0" y="4" font-size="11" fill="#2a2622">déplier : la rue vue d'en bas, écrasée par sa propre perspective, et 340 années qui</text>
+    <text x="0" y="20" font-size="11" fill="#2a2622">remontent dans le ciel comme une fumée lente. Chaque date est un événement qu'il a</text>
+    <text x="0" y="36" font-size="11" fill="#2a2622">senti, jamais vu — coloré selon le sens qui l'a porté. La rue, ici, n'est pas un lieu :</text>
+    <text x="0" y="52" font-size="11" fill="#2a2622">c'est une accumulation tactile.</text>
+
+    <text x="0" y="-50" font-size="9" fill="#5a5a5a">Sources : Wikipédia (rue du Château, hôtel de Goulaine de Harrouys, bombardements de Nantes 1943) · Patrimonia Nantes · BRGM (granit nantais).</text>
+  </g>
+
+  <g id="signature" transform="translate(1310 1830)">
+    <text x="0" y="0" font-size="9" font-style="italic" fill="#8b3a1e" text-anchor="end">Prisme Terra Forma nº4 — par les points de vue.</text>
+  </g>
+</svg>
